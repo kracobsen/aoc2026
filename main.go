@@ -43,7 +43,7 @@ var days = []day{
 
 func main() {
 	n := flag.Int("day", 0, "day to run (0 = all)")
-	fmt.Println("Hello")
+	flag.Parse()
 	for i, day := range days {
 		if *n != 0 && *n != i+1 {
 			continue
