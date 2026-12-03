@@ -9,3 +9,14 @@ func SplitLines(s string) []string {
 func SplitLineToChars(s string) []string {
 	return strings.Split(s, "")
 }
+
+func ReadGrid(s string) [][]string {
+	lines := SplitLines(s)
+	grid := [][]string{}
+	for _, line := range lines {
+		chars := SplitLineToChars(line)
+		grid = append(grid, chars)
+	}
+
+	return grid
+}
