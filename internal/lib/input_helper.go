@@ -10,6 +10,10 @@ func SplitLineToChars(s string) []string {
 	return strings.Split(s, "")
 }
 
+func SplitLineByString(s string, splitter string) []string {
+	return strings.Split(s, splitter)
+}
+
 func ReadGrid(s string) [][]string {
 	lines := SplitLines(s)
 	grid := [][]string{}
