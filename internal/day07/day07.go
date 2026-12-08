@@ -93,7 +93,6 @@ func Part2(input string) (string, error) {
 		unsolved_was = len(unsolved)
 	}
 
-	printStuck("X", unsolved, locations)
 	locationX := locations["X"]
 	return fmt.Sprintf("X: %v,%v", locationX.x, locationX.y), nil
 }
