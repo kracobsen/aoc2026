@@ -34,7 +34,6 @@ func Part1(input string) (string, error) {
 			results[result] = true
 		}
 	}
-	println(len(perms))
 	return strconv.Itoa(sum), nil
 }
 

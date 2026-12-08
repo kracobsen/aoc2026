@@ -19,7 +19,6 @@ func Part1(input string) (string, error) {
 	target := side_length - 1
 	matches := map[int]int{}
 	for _, corner := range findCorners(light_graph) {
-		println(corner)
 		visitAllToDepth(corner, light_graph, target, matches)
 	}
 	middle := 0
